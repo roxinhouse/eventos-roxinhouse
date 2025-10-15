@@ -1,0 +1,750 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    height: 100vh;
+}
+
+.roxo {
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 39px;
+}
+
+.roxo span {
+    animation: span 6s linear infinite;
+}
+
+@keyframes span {
+    0% {
+        color: gray;
+    }
+
+    50% {
+        color: purple;
+    }
+
+    100% {
+        color: rgba(255, 0, 0, 0.678);
+    }
+}
+
+.interface {
+    max-width: 1216px;
+    margin: 0 auto;
+}
+
+header {
+    padding: 60px 6%;
+}
+
+header>.interface {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a {
+    color: rgb(252, 249, 249);
+    text-decoration: none;
+    display: inline-block;
+    transition: .2s;
+}
+
+header nav.menudesktop a:hover {
+    color: #ffffff;
+    transform: scale(1.05);
+    transition: .2s;
+}
+
+header nav ul {
+    list-style-type: none;
+}
+
+header nav.menudesktop ul li {
+    display: inline-block;
+    padding: 0 72px;
+}
+
+header .btn-contato button {
+    padding: 6px 40px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #00ff08;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+header .btn-contato button:hover {
+    box-shadow: 0px 0px 8px #00ff08;
+}
+
+
+.flex {
+    display: flex;
+}
+
+section .top-do-site .flex {
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+
+.top-do-site h1 {
+    color: white;
+    font-size: 34px;
+    line-height: 38px;
+    position: relative;
+    top: 108px;
+    left: 24px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.top-do-site .txt-topo-site h1 span {
+    color: #00ff08;
+    font-size: 70px;
+}
+
+.top-do-site .txt-topo-site p {
+    color: #fff;
+    position: relative;
+    top: 113px;
+    left: 24px;
+    margin: 30px 0px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 17px;
+}
+
+section .btn-contato button {
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #00ff08;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+    position: relative;
+    top: 123px;
+    transition: .2s;
+    position: relative;
+    left: 24px;
+}
+
+section .btn-contato button:hover {
+    transform: scale(1.05);
+    transition: .2s;
+}
+
+.top-do-site .img-topo-site {
+    position: relative;
+    top: 60px;
+    left: 75px;
+    width: 100px;
+}
+
+.top-do-site .img-topo-site img {
+    border-radius: 50%;
+}
+
+section .flex .redesocial img {
+    width: 57px;
+    position: relative;
+    top: 123px;
+    left: 24px;
+    margin: 9px;
+}
+
+.img-topo-site img {
+    width: 360px;
+    border: none;
+    opacity: 0.8;
+    z-index: 2;
+    background: transparent;
+    transition: 3s;
+    animation: img2 6s ease-in-out infinite;
+    overflow: hidden;
+}
+
+.img-topo-site img:hover {
+    transition: 5s;
+    cursor: pointer;
+}
+
+.p1 {
+    position: relative;
+    top: 76px;
+    left: -17px;
+    font-size: 17px;
+    color: rgb(90, 80, 80);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    animation: p 7s linear infinite;
+}
+
+@keyframes p {
+    0% {
+        color: #a2a3a2;
+    }
+
+    50% {
+        color: white;
+    }
+}
+
+section .especialidades {
+    padding: 46px 4%;
+}
+
+h2.titulo {
+    color: white;
+    font-size: 33px;
+    text-align: center;
+    position: relative;
+    top: 150px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h2.titulo span {
+    color: #00ff08;
+}
+
+.especialidades .especialidades-box {
+    color: white;
+    padding: 24px 4%;
+    position: relative;
+    top: 163px;
+    margin-top: 100px;
+    border-radius: 20px;
+    transition: .2s;
+
+}
+
+.especialidades .especialidades-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 0px 8px white;
+    transition: .2s;
+}
+
+.especialidades .especialidades-box i {
+    font-size: 70px;
+    color: #00ff08;
+}
+
+.especialidades .especialidades-box h3 {
+    font-size: 28px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 11px 0;
+}
+
+.especialidades .especialidades-box p {
+    padding: 4%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+section.especialidades .flex {
+    gap: 60px;
+}
+
+.sobre {
+    width: 450px;
+    height: 400px;
+    position: relative;
+    top: 143px;
+    border-radius: 20px;
+}
+
+section.sobre {
+    padding: 40px 4%;
+}
+
+.sobre .txt-sobre {
+    color: white;
+    position: relative;
+    top: 235px;
+    left: 26px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.sobre .txt-sobre h2 {
+    font-size: 44px;
+    line-height: 45px;
+    margin-bottom: 30px;
+}
+
+.sobre .txt-sobre h2 span {
+    color: #00ff08;
+    display: block;
+}
+
+.sobre .txt-sobre p {
+    margin: 17px 0;
+    text-align: justify;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.btn-social button {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background-color: #00ff08;
+    font-size: 22px;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: .2s;
+}
+
+.sobre .txt-sobre .btn-social button:hover {
+    box-shadow: 0px 0px 8px #00ff08;
+    transform: scale(1.05);
+    transition: .2s;
+}
+
+section.formulario h2 {
+    color: white;
+    font-size: 33px;
+    text-align: center;
+    position: relative;
+    top: -100px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+section.formulario h2 span {
+    color: #00ff08;
+}
+
+section.formulario {
+    padding: 480px 4%;
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: -5px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    background-color: rgb(34, 33, 33);
+    border: none;
+    outline: 0;
+    padding: 20px 15px;
+    border-radius: 15px;
+    color: white;
+    font-size: 18px;
+}
+
+form input::placeholder {
+    color: rgb(199, 197, 197);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+form textarea {
+    resize: none;
+    max-height: 200px;
+    height: 200px;
+}
+
+form .btn-enviar {
+    margin-top: 20px;
+    text-align: center;
+}
+
+form .btn-enviar input[type=submit] {
+    width: 120px;
+    background-color: #00ff08;
+    color: black;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+form .btn-enviar input[type=submit]:hover {
+    box-shadow: 0px 0px 6px #00ff08;
+    transform: scale(1.05);
+    transition: .2s;
+}
+
+footer {
+    padding: 40px 4%;
+    position: relative;
+    top: -393px;
+    box-shadow: 0px 0px 40px 10px #ffffff1d;
+}
+
+footer .interface h2 {
+    color: white;
+    position: relative;
+    left: 56px;
+}
+
+footer .interface h2 span {
+    color: #00ff08;
+    display: block;
+    font-size: 33px;
+}
+
+footer .flex {
+    justify-content: space-between;
+    position: relative;
+    top: 19px;
+    left: -114px;
+}
+
+footer .line-footer {
+    padding: 20px 0;
+}
+
+.borda {
+    border-bottom: 2px solid #00ff08;
+    position: relative;
+    top: -64px;
+}
+
+footer .line-footer p i {
+    color: #00ff08;
+    font-size: 22px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    position: relative;
+    top: 56px;
+    padding: 10px;
+}
+
+footer .line-footer p a {
+    color: #fff;
+    position: relative;
+    top: 56px;
+}
+
+.btn-social a {
+    width: 90px;
+    height: 70px;
+    border-radius: 50%;
+    border: none;
+    background-color: #00ff08;
+    font-size: 22px;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: .2s;
+}
+
+
+@media screen and (max-width:1319.39px) {
+    .img-topo-site img {
+        width: 280px;
+    }
+}
+
+@media screen and (max-width:1272.22px) {
+    .txt-sobre p {
+        padding: 0 4%;
+        font-size: 15px;
+        position: relative;
+        left: -39px;
+    }
+
+    .especialidades-box {
+        width: 300px;
+        font-size: 18px;
+        padding: -3px 4%;
+        position: relative;
+        left: 58px;
+    }
+
+    .img-topo-site img {
+        width: 280px;
+    }
+
+    .sobre {
+        padding: 10px;
+    }
+
+
+}
+
+@media screen and (max-width:546.67px) {
+
+    .menudesktop,
+    .btn-contato {
+        display: none;
+    }
+
+    .flex {
+        flex-direction: column-reverse;
+    }
+
+    .img-topo-site img {
+        position: relative;
+        left: -25px;
+    }
+
+    .especialidades-box i,
+    p,
+    h3 {
+        position: relative;
+        right: 12px;
+        padding: -90px;
+        justify-content: center;
+
+    }
+
+    .especialidades h3 {
+        font-size: 25px;
+    }
+
+    .especialidades i {
+        padding: -32px;
+    }
+
+    .txt-topo-site h1 {
+        font-size: 23px;
+        display: inline-flex;
+        position: relative;
+        right: 32px;
+    }
+
+    .txt-sobre h2 {
+        position: relative;
+        top: -163px;
+        right: 38px;
+        text-align: center;
+    }
+
+    .txt-sobre p {
+        position: relative;
+        top: -169px;
+        padding: 25px;
+        text-align: center;
+    }
+
+    .img-sobre {
+        position: relative;
+        top: -59px;
+        top: -95px;
+    }
+
+    .btn-social {
+        position: relative;
+        top: 201px;
+
+    }
+
+    footer .btn-social {
+        position: relative;
+        top: 34px;
+        left: 214px;
+    }
+
+    footer .logo-footer h2 {
+        font-size: 40px;
+        position: relative;
+        top: -49px;
+        left: 139px;
+    }
+
+    .borda {
+        position: relative;
+        top: -103px;
+    }
+
+    .line-footer a i {
+        width: 300px;
+    }
+
+    .sobre {
+        width: 369px;
+        height: 270px;
+    }
+
+    form {
+        max-width: 370px;
+    }
+
+    form input,
+    textarea {
+        position: relative;
+        top: -40px;
+    }
+
+    .top-do-site .txt-topo-site p {
+        position: relative;
+        left: -10px;
+        padding: 0 6%;
+    }
+
+    footer .line-footer p a {
+        font-size: 22px;
+        text-decoration: none;
+        position: relative;
+        left: 13px;
+    }
+
+    footer .line-footer p i {
+        font-size: 25px;
+        position: relative;
+        left: 12px;
+    }
+
+    footer .btn-social {
+        display: none;
+    }
+
+    .btn-abrir-menu i {
+        color: #ffffff;
+        font-size: 40px;
+        display: block;
+    }
+
+    header .btn-abrir-menu i {
+        color: #00ff08;
+        font-size: 40px;
+        display: block;
+        position: relative;
+        right: 15px;
+        position: fixed;
+        background-color: #292828;
+        border-radius: 1000px;
+        padding: 10px;
+        z-index: 77777;
+    }
+
+    footer {
+        width: 377px;
+        position: relative;
+        left: 14px;
+    }
+
+}
+
+/*menu mobile */
+.menu-mobile {
+    background-color: black;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 99999;
+    width: 0%;
+    overflow: hidden;
+    transition: .5s;
+}
+
+.menu-mobile nav ul {
+    text-align: right;
+}
+
+.menu-mobile nav ul li a {
+    color: white;
+    font-size: 25px;
+    font-weight: 300;
+    padding: 26px 8%;
+    display: block;
+    border-radius: 20px;
+}
+
+.menu-mobile nav ul li a:hover {
+    background-color: #00ff08;
+    color: black;
+}
+
+.menu-mobile .btn-fechar {
+    padding: 20px 5%;
+}
+
+.menu-mobile .btn-fechar i {
+    color: #00ff08;
+    font-size: 30px;
+}
+
+.btn-abrir-menu i {
+    color: #00ff08;
+    font-size: 40px;
+    display: none;
+}
+
+.overlay-menu {
+    background-color: rgba(0, 0, 0, 0.63);
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 8888;
+    display: none;
+}
+
+.menu-mobile.abrir-menu {
+    width: 70%;
+    display: block;
+}
+
+.menu-mobile.abrir-menu~.overlay-menu {
+    display: block;
+}
+
+@media screen and (max-width:1326.67px) {
+    header .btn-abrir-menu i {
+        color: #00ff08;
+        font-size: 40px;
+        display: block;
+        position: relative;
+        right: 54px;
+        top: 67px;
+        position: fixed;
+        background-color: #292828;
+        background-color: transparent;
+        border: 1px solid white;
+        border-radius: 1000px;
+        padding: 10px;
+        z-index: 77777;
+    }
+
+    .menudesktop {
+        display: none;
+    }
+
+    .btn-contato {
+        display: none;
+    }
+
+    .logo-footer {
+        position: relative;
+        left: 69px;
+    }
+}
+
+@media screen and (max-width:1188.89px) {
+    .img-topo-site {
+        display: none;
+    }
+
+    footer {
+        position: relative;
+        left: 7%;
+    }
+
+    .txt-topo-site h1 {
+        font-size: 18px;
+    }
+
+    .txt-topo-site h1 {
+        font-size: 23px;
+        display: inline-flex;
+        position: relative;
+        left: 12px;
+    }
+    .especialidades-box {
+        padding: 33px;
+    }
+}
